@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian vault settings (personal editor config)
+.obsidian/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
